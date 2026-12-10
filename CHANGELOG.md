@@ -1,3 +1,9 @@
+# 1.3.20 - Nokogiri 1.19 compatibility
+
+## Misc
+
+- Allow Nokogiri 1.19.x so applications can adopt the Rails 8.0.5.2 security update.
+
 # 1.3.19 - Rails 8 compatibility
 
 ## Bugfixes
